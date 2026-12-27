@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vocabulary">Vocabulário</string>
+    <string name="vocab_save_title">Salvar no vocabulário?</string>
+    <string name="vocab_word">Palavra ou frase</string>
+    <string name="vocab_meaning">Significado (opcional)</string>
+    <string name="vocab_not_now">Agora não</string>
+    <string name="vocab_close">Fechar</string>
+    <string name="vocab_ask">Perguntar ao grifar ou copiar</string>
+    <string name="vocab_study">Estudar</string>
+    <string name="vocab_export">Exportar</string>
+    <string name="vocab_search">Buscar</string>
+    <string name="vocab_empty">Nenhuma palavra ainda. Grife ou copie uma palavra para adicionar.</string>
+    <string name="vocab_done">Revisão concluída.</string>
+    <string name="vocab_reveal">Ver significado</string>
+    <string name="vocab_no_meaning">Sem significado anotado.</string>
+    <string name="vocab_again">Rever</string>
+    <string name="vocab_known">Já sei</string>
+    <string name="vocab_error">Não foi possível ler ou salvar o vocabulário.</string>
+</resources>

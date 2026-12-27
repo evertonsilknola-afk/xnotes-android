@@ -1316,6 +1316,9 @@ class Editor(context: Context, val pane: Pane = Pane.PRIMARY) : ToolPopupHost, S
             val steps = made.groupBy({ it.first }, { it.second })
                 .mapNotNull { (i, marks) -> pages.getOrNull(i)?.let { AddMarkups(it, marks) } }
             if (steps.isNotEmpty()) applyMarkupEdit(steps.singleOrNull() ?: CompositeCommand(steps))
+            if (type == MarkupType.HIGHLIGHT || type == MarkupType.UNDERLINE) {
+                VocabularyUi.offer(appContext, made.joinToString(" ") { it.second.text })
+            }
         }
     }
 
@@ -1492,6 +1495,7 @@ class Editor(context: Context, val pane: Pane = Pane.PRIMARY) : ToolPopupHost, S
         markupMenu = null
         val cm = appContext.getSystemService(android.content.Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager
         cm.setPrimaryClip(android.content.ClipData.newPlainText(appContext.getString(R.string.copy), menu.markup.text))
+        VocabularyUi.offer(appContext, menu.markup.text)
     }
 
     fun openMarkupLink() {
@@ -1593,6 +1597,7 @@ class Editor(context: Context, val pane: Pane = Pane.PRIMARY) : ToolPopupHost, S
             val cm = appContext.getSystemService(android.content.Context.CLIPBOARD_SERVICE)
                 as? android.content.ClipboardManager ?: return@withPdfSelectionText
             runCatching { cm.setPrimaryClip(android.content.ClipData.newPlainText("xnotes text", text)) }
+            VocabularyUi.offer(appContext, text)
         }
         pdfText.clear()
     }
@@ -10495,7 +10500,7 @@ class Editor(context: Context, val pane: Pane = Pane.PRIMARY) : ToolPopupHost, S
         val cm = appContext.getSystemService(android.content.Context.CLIPBOARD_SERVICE)
             as? android.content.ClipboardManager ?: return
         cm.setPrimaryClip(android.content.ClipData.newPlainText("xnotes text", text))
-        if (cut) flowText.replaceExternal(sel, "")
+        if (cut) flowText.replaceExternal(sel, "") else VocabularyUi.offer(appContext, text)
     }
 
     /**

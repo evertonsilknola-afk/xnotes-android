@@ -220,6 +220,7 @@ class EditorActivity : ComponentActivity() {
                 com.xnotes.platform.sync.SyncEngine.appReturned() // Drive sync, when connected, checks at launch
             }
             XnotesTheme(ed.palette, ed.cornerStyle) {
+                com.xnotes.ui.VocabularyHost()
                 CompositionLocalProvider(com.xnotes.ui.LocalToolbarLook provides ed.toolbarLook, com.xnotes.ui.glass.LocalGlassLook provides ed.glassLook) {
                     Box(modifier = Modifier.fillMaxSize()) {
                         if (ready) {

@@ -1583,4 +1583,21 @@
     <string name="pref_wifi_only_desc">Waits while on mobile data or another metered network.</string>
     <string name="pref_status">Status</string>
     <string name="pref_sync_page">Sync page</string>
+    <string name="vocabulary">Vocabulary</string>
+    <string name="vocab_save_title">Save to vocabulary?</string>
+    <string name="vocab_word">Word or phrase</string>
+    <string name="vocab_meaning">Meaning (optional)</string>
+    <string name="vocab_not_now">Not now</string>
+    <string name="vocab_close">Close</string>
+    <string name="vocab_ask">Ask to save when I highlight or copy</string>
+    <string name="vocab_study">Study</string>
+    <string name="vocab_export">Export</string>
+    <string name="vocab_search">Search</string>
+    <string name="vocab_empty">No words yet. Highlight or copy a word to add it.</string>
+    <string name="vocab_done">Review finished.</string>
+    <string name="vocab_reveal">Show meaning</string>
+    <string name="vocab_no_meaning">No meaning written yet.</string>
+    <string name="vocab_again">Review again</string>
+    <string name="vocab_known">I know it</string>
+    <string name="vocab_error">Could not read or save the vocabulary.</string>
 </resources>
